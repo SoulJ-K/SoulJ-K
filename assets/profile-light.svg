@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330" role="img" aria-label="김솔지 — Java 운영개발 · AI 솔루션·업무자동화 개발 지향"><title>김솔지 — Java 운영개발 · AI 솔루션·업무자동화 개발 지향</title><g font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+        <rect width="1080" height="330" rx="12" fill="#f7f8fa"/>
+        <path d="M0 0h10v330H0Z" fill="#177c68"/>
+        <text x="48" y="48" font-size="14" font-weight="600" letter-spacing="2" fill="#596677">SOLJI KIM / PORTFOLIO</text>
+        <text x="46" y="119" font-size="55" font-weight="750" letter-spacing="-2" fill="#19222d">김솔지</text>
+        <text x="46" y="189" font-size="36" font-weight="750" letter-spacing="-2" fill="#19222d">Java 운영개발</text>
+        <path d="M48 224H655" stroke="#dce3e9"/>
+        
+        <text x="48" y="268" font-size="21" fill="#596677">AI 솔루션·업무자동화 개발 지향</text>
+        <g transform="translate(820 156)">
+          <circle r="105" fill="none" stroke="#dce3e9"/>
+          <circle r="78" fill="none" stroke="#dce3e9"/>
+          <path d="M-77 25L-25-38 34 14 88-65" fill="none" stroke="#177c68" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#f7f8fa" stroke="#177c68" stroke-width="4"><circle cx="-77" cy="25" r="8"/><circle cx="-25" cy="-38" r="8"/><circle cx="34" cy="14" r="8"/></g>
+          <circle cx="88" cy="-65" r="11" fill="#177c68"/>
+          <text x="-65" y="143" font-size="12" letter-spacing="3" fill="#596677">PERSONAL PROJECTS</text>
+        </g></g></svg>
