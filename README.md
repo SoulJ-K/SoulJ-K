@@ -22,7 +22,7 @@
 
 운영개발에서 경험했던 문의 처리 업무를 개인 프로젝트로 구현하고 있습니다. 현재 가상 데이터로 처리 과정을 시험하고 있습니다.
 
-[문제와 해결 과정 보기 →](projects/voc-agent.md)
+[문제와 해결 과정 보기 →](https://github.com/SoulJ-K/voc-agent)
 
 <a href="projects/my-nubidal.md">
 <picture>
