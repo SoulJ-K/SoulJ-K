@@ -1,65 +1,74 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
-  <img src="assets/profile-light.svg" width="1080" alt="김솔지 | Java 운영개발 · AI 솔루션·업무자동화 개발 지향">
-</picture>
+![김솔지 | 현장의 불편을 자동화로 바꾸는 사람](assets/hero-banner.svg)
 
-통신사 온라인몰 운영개발팀에서 고객 문의와 오류를 조사하고, 신규 요금제 요구사항을 정리했습니다.
+<p>
+  <a href="https://ohwhatif.fun/"><img src="https://img.shields.io/badge/포트폴리오-ohwhatif.fun-0f766e?style=for-the-badge" alt="포트폴리오" /></a>
+  <a href="https://github.com/SoulJ-K/voc-agent"><img src="https://img.shields.io/badge/VOC_Agent-소스_보기-24292f?style=for-the-badge&logo=github" alt="VOC Agent" /></a>
+  <a href="https://github.com/SoulJ-K/my-nubidal/releases"><img src="https://img.shields.io/badge/마이_누비달-v0.1.3_체험판-2da44e?style=for-the-badge&logo=apple" alt="마이 누비달 릴리즈" /></a>
+</p>
 
-현재는 AI 코딩 도구와 협업하며 **고객 문의 처리 프로그램**과 **macOS 일정 관리 앱**을 개발하고 있습니다.
+## 💼 실무 경력 및 기술
 
-[VOC 프로젝트](projects/voc-agent.md) · [마이 누비달](projects/my-nubidal.md) · [AI 협업 방식](#ai-collaboration)
+**씨엘정보기술 · 운영개발 (대리)** &nbsp;·&nbsp; 2020.10 – 2023.12 (3년 3개월)
 
-## 만들고 있는 것
+- **원인 추적** — SKT T world 다이렉트샵 운영개발팀에서 WAS 로그와 기록을 바탕으로 고객 문의·오류 원인 해결
+- **요건 정리** — 신규 요금제 출시 과정에서 부서마다 다르던 명칭과 요구사항을 `Jira`로 정리·통일
+- **대응 기록** — 반복 이슈의 원인과 해결 방법을 사내 `Wiki`에 문서화해 운영 효율 개선
 
-<a href="projects/voc-agent.md">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/voc-dark.svg">
-  <img src="assets/voc-light.svg" width="1080" alt="고객 문의 처리 도구 프로젝트 소개 열기">
-</picture>
-</a>
+**실무** &nbsp;
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 
-문의가 들어오면 주문·결제 기록을 확인하고, 담당자의 검토와 답변 작성을 돕는 프로그램입니다.
+**개인 프로젝트 · AI 협업** &nbsp;
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
 
-운영개발에서 경험했던 문의 처리 업무를 개인 프로젝트로 구현하고 있습니다. 현재 가상 데이터로 처리 과정을 시험하고 있습니다.
+## 🚀 대표 프로젝트
 
-[문제와 해결 과정 보기 →](https://github.com/SoulJ-K/voc-agent)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SoulJ-K/voc-agent">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/voc-dark.svg">
+          <img src="assets/voc-light.svg" alt="VOC Agent">
+        </picture>
+      </a>
+      <br /><br />
+      <strong>VOC Agent (고객 문의 처리 도구)</strong><br />
+      주문·결제 기록 대조부터 담당자 승인 절차를 거쳐 고객 답변까지 연결하는 AI 업무자동화 시제품<br /><br />
+      <sub>가상 문의 100건 기준 Salesforce·AI·Slack·고객 화면 연동 시연 검증</sub><br /><br />
+      <a href="https://github.com/SoulJ-K/voc-agent"><strong>소스 보기 →</strong></a> &nbsp;·&nbsp; <a href="projects/voc-agent.md">요약 보기</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/SoulJ-K/my-nubidal">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/nubidal-dark.svg">
+          <img src="assets/nubidal-light.svg" alt="마이 누비달">
+        </picture>
+      </a>
+      <br /><br />
+      <strong>마이 누비달 (macOS 비서 펫 앱)</strong><br />
+      타이머·일정 알림에 ‘했어요 / 아직이에요’로 답하며 미완료 일을 다시 챙겨주는 4단계 성장 펫 앱<br /><br />
+      <sub>macOS 체험판 <code>v0.1.3</code> 공식 Releases 배포 중</sub><br /><br />
+      <a href="https://github.com/SoulJ-K/my-nubidal"><strong>저장소 보기 →</strong></a> &nbsp;·&nbsp; <a href="https://github.com/SoulJ-K/my-nubidal/releases">다운로드</a>
+    </td>
+  </tr>
+</table>
 
-<a href="projects/my-nubidal.md">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nubidal-dark.svg">
-  <img src="assets/nubidal-light.svg" width="1080" alt="마이 누비달 프로젝트 소개 열기">
-</picture>
-</a>
+<br />
 
-펫을 키우면서 타이머와 일정 알림을 이용하는 macOS 앱입니다. 알림에 ‘했어요’ 또는 ‘아직이에요’로 답하고, 미완료한 일은 다시 알릴 시간을 정할 수 있습니다.
-
-직접 사용하며 입력 방식과 알림 동작을 다듬고 있습니다.
-
-[사용 흐름과 개발 과정 보기 →](projects/my-nubidal.md)
-
-## 운영에서 쌓은 경험
-
-**씨엘정보기술 · 운영개발** &nbsp; 2020.10–2023.12
-
-- **원인 추적** — SKT T world 다이렉트샵 운영개발팀에서 로그와 기록으로 문의·오류를 조사했습니다.
-- **요건 정리** — 신규 요금제 출시 과정에서 부서별 명칭과 요구사항을 Jira로 정리했습니다.
-- **대응 기록** — 반복 이슈의 원인과 해결 방법을 Wiki에 남겼습니다.
-
-## 기술과 활용
-
-**실무** &nbsp; `Java` `Spring Boot` `Oracle` `Git` `Jenkins`  
-**개인 프로젝트 · AI 협업** &nbsp; `TypeScript` `Electron` `SQLite` `Salesforce`
-
-<a id="ai-collaboration"></a>
 <details>
-<summary><strong>AI 협업에서 제가 맡은 일</strong></summary>
+<summary><strong>🤖 AI 협업에서 제가 맡은 일</strong></summary>
 
-기획, AI 코딩 에이전트에 작업 지시, 구현 결과의 동작 확인을 맡았습니다. 코드 작성·시험·문서화는 AI 도구와 협업합니다.
-
-AI가 구현한 기능을 실행해 보면서 입력 방식과 화면의 동작을 확인하고, 필요한 수정을 요청합니다.
+문제 정의와 기획, AI 코딩 에이전트에 작업 지시, 구현 결과의 실제 동작 확인을 맡았습니다. 코드 작성·테스트·문서화는 AI 도구와 협업하며, 직접 실행해 보고 입력 방식과 화면 동작을 검증합니다.
 
 </details>
 
 ---
 
-<sub>두 프로젝트 모두 개발 중입니다. 소스는 비공개로 유지하며, 연결된 소개에서 확인한 범위와 남은 검증을 안내합니다. · 2026.12</sub>
+<sub>각 프로젝트 저장소와 <a href="https://ohwhatif.fun/">포트폴리오(ohwhatif.fun)</a>에서 실제 동작 화면과 검증 범위를 확인하실 수 있습니다. · 2026.12</sub>

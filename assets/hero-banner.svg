@@ -1,0 +1,33 @@
+<svg viewBox="0 0 896 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="55%" stop-color="#132a3a" />
+      <stop offset="100%" stop-color="#0f4c5c" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="896" height="220" rx="12" fill="url(#bgGrad)" />
+
+  <circle cx="760" cy="40" r="110" fill="#2dd4bf" fill-opacity="0.06" />
+  <circle cx="820" cy="180" r="80" fill="#38bdf8" fill-opacity="0.08" />
+
+  <rect x="615" y="34" width="245" height="152" rx="10" fill="#0b1220" fill-opacity="0.75" stroke="#334155" stroke-width="1" />
+  <circle cx="635" cy="52" r="4" fill="#ef4444" />
+  <circle cx="649" cy="52" r="4" fill="#f59e0b" />
+  <circle cx="663" cy="52" r="4" fill="#10b981" />
+  <text x="633" y="84" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="12">$ problem --trace</text>
+  <text x="633" y="106" fill="#38bdf8" font-family="ui-monospace, Menlo, monospace" font-size="12">› WAS log &amp; root cause</text>
+  <text x="633" y="128" fill="#2dd4bf" font-family="ui-monospace, Menlo, monospace" font-size="12">› AI workflow + approval</text>
+  <text x="633" y="156" fill="#e2e8f0" font-family="ui-monospace, Menlo, monospace" font-size="12" font-weight="bold">✓ solved_with_tool()</text>
+
+  <rect x="36" y="36" width="4" height="148" rx="2" fill="url(#glowGrad)" />
+  <text x="54" y="54" fill="#2dd4bf" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">SOLJI KIM</text>
+  <text x="54" y="94" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Noto Sans KR', sans-serif" font-size="25" font-weight="800">현장의 불편을 자동화로 바꾸는 사람,</text>
+  <text x="54" y="128" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Noto Sans KR', sans-serif" font-size="25" font-weight="800">김솔지입니다.</text>
+  <text x="54" y="168" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Noto Sans KR', sans-serif" font-size="14">Java 운영개발 3년 3개월 · 문제의 끝까지 가는 사람</text>
+</svg>
